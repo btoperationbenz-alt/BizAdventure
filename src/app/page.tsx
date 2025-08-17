@@ -367,20 +367,6 @@ export default function Home() {
         </div>
 
         <div className="w-full max-w-4xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8">
-            <div className="relative py-4">
-              <div className="absolute inset-0 flex items-center" aria-hidden="true">
-                <div className="w-full border-t border-gray-300" />
-              </div>
-              <div className="relative flex justify-center">
-                <span className="bg-gray-50 dark:bg-gray-800/20 px-3 text-2xl font-medium text-gray-900 dark:text-gray-100">Wintru充值提款帮助</span>
-              </div>
-            </div>
-            <p className="mt-4 text-center text-muted-foreground">
-              凭借丰富的游戏种类和诱人的奖金比率,Wintru已成为博彩爱好者们的热门目的地。这得益于对这个游乐场持续投资和创新的结果。然而,仍然有很多人不知道如何以最简单的方式进行存款。接下来的文章将指导您轻松完成存款流程,帮助您获得最佳的投注体验。
-            </p>
-        </div>
-
-        <div className="w-full max-w-4xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8">
             <div className="flex justify-center items-center gap-2 mb-6">
                 <HelpCircle className="h-8 w-8 text-primary" />
                 <h2 className="text-3xl font-bold text-center">Wintru - Customer FAQ</h2>
@@ -465,6 +451,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
