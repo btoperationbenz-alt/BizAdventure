@@ -33,8 +33,7 @@ export default function Home() {
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative">
                   <Image src="https://placehold.co/1200x675.png" alt="Feature Image" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="corporate office" />
                    <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-4">
-                    <h1 className="text-4xl md:text-6xl font-bold">Unlock Your Potential</h1>
-                    <p className="mt-4 text-xl md:text-2xl">New features available now</p>
+                    <h1 className="text-4xl md:text-6xl font-bold">Free Credit K88</h1>
                   </div>
                 </CardContent>
               </Card>
