@@ -32,18 +32,18 @@ export function Footer() {
             </div>
             <div className="container mx-auto mt-8 pt-8 border-t border-gray-700 text-center text-xs">
                 <div className="flex justify-center flex-wrap space-x-4">
-                    <a href="#" className="hover:text-white">Terms of Use</a>
-                    <a href="#" className="hover:text-white">Contact Us</a>
-                    <a href="#" className="hover:text-white">Privacy Policy</a>
-                    <a href="#" className="hover:text-white">Responsible Gaming</a>
-                    <a href="#" className="hover:text-white">FAQ</a>
-                    <a href="#" className="hover:text-white">Deposit Help</a>
-                    <a href="#" className="hover:text-white">Withdrawal Help</a>
-                    <a href="#" className="hover:text-white">Online Customer Service</a>
-                    <a href="#" className="hover:text-white">Agent Center</a>
-                    <a href="#" className="hover:text-white">Mobile App</a>
-                    <a href="#" className="hover:text-white">Careers</a>
-                    <a href="#" className="hover:text-white">Sitemap</a>
+                    <span>Terms of Use</span>
+                    <span>Contact Us</span>
+                    <span>Privacy Policy</span>
+                    <span>Responsible Gaming</span>
+                    <span>FAQ</span>
+                    <span>Deposit Help</span>
+                    <span>Withdrawal Help</span>
+                    <span>Online Customer Service</span>
+                    <span>Agent Center</span>
+                    <span>Mobile App</span>
+                    <span>Careers</span>
+                    <span>Sitemap</span>
                 </div>
             </div>
         </footer>
