@@ -46,7 +46,7 @@ export default function Home() {
         </Carousel>
 
         <div className="w-full max-w-4xl text-center my-8">
-          <h2 className="text-2xl font-bold text-foreground">Wintru - Wintru Official Site - WINTRU SPORTS</h2>
+          <h2 className="text-2xl font-bold text-foreground">Wintru - Wintru Official Site - WINTRU GAMES</h2>
         </div>
 
         <div className="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-4">
