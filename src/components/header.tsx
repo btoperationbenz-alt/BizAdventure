@@ -14,7 +14,9 @@ export function Header() {
           <Button asChild variant="link" className="text-foreground">
             <Link href="/help-center">Wintru Help Center</Link>
           </Button>
-          <Button variant="link" className="text-foreground">Wintru Careers</Button>
+          <Button asChild variant="link" className="text-foreground">
+            <Link href="/careers">Wintru Careers</Link>
+          </Button>
           <Button variant="link" className="text-foreground">Download Wintru App</Button>
           <Button variant="link" className="text-foreground">Wintru News</Button>
         </div>
