@@ -62,6 +62,20 @@ const mainNews = [
         image: "https://placehold.co/150x100.png",
         date: "14 Aug",
         hint: "fans cheering stadium",
+    },
+    {
+        title: "Wintru Sports In-depth Interpretation - A Tough Match at the Emirates Stadium! Arsenal's home momentum is strong, can Declan Rice's long shot change the game?",
+        description: "As the season enters its final stretch, Arsenal [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "08 Aug",
+        hint: "emirates stadium match",
+    },
+    {
+        title: "Wintru Sports Exclusive Analysis - Arsenal's 3-0 Thrashing of Manchester United: Sanchez and Özil's 'Tactical Masterclass' Victory",
+        description: "On this shocking North London night in the Premier League, Arsenal [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "07 Aug",
+        hint: "ozil sanchez arsenal",
     }
 ];
 
