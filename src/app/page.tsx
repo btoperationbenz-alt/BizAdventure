@@ -27,60 +27,60 @@ export default function Home() {
 
   const newsArticles = [
     {
+      date: { day: '18', month: 'Aug' },
+      title: 'Wintru Launches New High-Roller Slot Tournament',
+      description: 'Compete for massive prizes in our exclusive new slot tournament. Are you ready to spin and win?',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'casino tournament prize'
+    },
+    {
+      date: { day: '17', month: 'Aug' },
+      title: 'Inside Wintru LIVE: A Behind-the-Scenes Look',
+      description: 'Meet our professional dealers and discover the magic behind our immersive live casino experience.',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'casino dealer smiling'
+    },
+    {
       date: { day: '16', month: 'Aug' },
-      title: 'Wintru In-Depth: A Thrilling Championship Battle',
-      description: 'A focus on the key match at Fratton Park...',
+      title: 'Get Ready for the Wintru Sports Super Weekend',
+      description: 'Boosted odds and special promotions on all major league games this weekend. Don\'t miss out!',
       image: 'https://placehold.co/400x300.png',
-      hint: 'soccer player celebrating'
+      hint: 'stadium lights night'
+    },
+    {
+      date: { day: '15', month: 'Aug' },
+      title: 'Player Wins Record Jackpot on a Wintru Slot!',
+      description: 'A lucky player from Port Moresby hit a life-changing jackpot. Could you be next?',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'jackpot winner celebration'
     },
     {
       date: { day: '14', month: 'Aug' },
-      title: 'Exclusive Analysis: Crystal Palace\'s Tactical Shift',
-      description: 'Can De Boer turn the tide after a tough loss?...',
+      title: 'Wintru App Update: New Features & Smoother Gameplay',
+      description: 'We\'ve rolled out a new update for our mobile app with exciting features and performance improvements.',
       image: 'https://placehold.co/400x300.png',
-      hint: 'coach celebrating trophy'
-    },
-    {
-      date: { day: '14', month: 'Aug' },
-      title: 'Wintru Special: Euro 2024 Kit Panorama',
-      description: 'As the Euro 2024 approaches, we look at the designs...',
-      image: 'https://placehold.co/400x300.png',
-      hint: 'fans cheering stadium'
+      hint: 'mobile phone apps'
     },
     {
       date: { day: '13', month: 'Aug' },
-      title: 'Sunderland\'s 5-0 Victory Over Southampton',
-      description: 'On this afternoon at the Stadium of Light, Sunderland used...',
+      title: 'Explore the Newest Additions to Wintru Other Games',
+      description: 'From Keno to unique arcade challenges, discover the latest fun games added to our collection.',
       image: 'https://placehold.co/400x300.png',
-      hint: 'soccer players action'
+      hint: 'arcade games neon'
     },
     {
       date: { day: '12', month: 'Aug' },
-      title: 'Tottenham Hotspur Midfield Dynamics Explored',
-      description: 'A deep dive into the tactics and player roles...',
+      title: 'Wintru VIP Program: Exclusive Rewards Await',
+      description: 'Learn about the perks and benefits of becoming a Wintru VIP member today.',
       image: 'https://placehold.co/400x300.png',
-      hint: 'team celebrating goal'
+      hint: 'luxury lifestyle rewards'
     },
     {
       date: { day: '11', month: 'Aug' },
-      title: 'Chelsea\'s New Signing Makes an Impact',
-      description: 'The recent transfer is already proving his worth on the field...',
+      title: 'Responsible Gaming: Our Commitment at Wintru',
+      description: 'Read about our dedication to providing a safe and responsible gaming environment for all our players.',
       image: 'https://placehold.co/400x300.png',
-      hint: 'soccer player tackling'
-    },
-    {
-      date: { day: '10', month: 'Aug' },
-      title: 'A Look at International Football Rivalries',
-      description: 'Exploring the passion and history behind the world\'s biggest matches...',
-      image: 'https://placehold.co/400x300.png',
-      hint: 'soccer players intense'
-    },
-    {
-      date: { day: '09', month: 'Aug' },
-      title: 'Dramatic Finish in the Latest Derby',
-      description: 'A last-minute goal decides the heated contest between rivals...',
-      image: 'https://placehold.co/400x300.png',
-      hint: 'soccer players challenge'
+      hint: 'support help concept'
     },
   ];
 
