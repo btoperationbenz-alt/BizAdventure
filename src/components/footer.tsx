@@ -22,7 +22,6 @@ export function Footer() {
                 </div>
                 <div>
                     <h3 className="font-bold text-lg mb-4 text-white">Contact Us</h3>
-                    <p>Website: http://sputnikedu.com/</p>
                     <p>Address: G/F, 18-19, Wai King Street 1-3, To Kwa Wan</p>
                     <p>Phone: 23336422</p>
                     <p>Email: kaiyun66top@gmail.com</p>
