@@ -79,9 +79,9 @@ export default function Home() {
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
                     <Image src="https://placehold.co/1200x675.png" alt="Live Stream" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female streamer game" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-8 flex flex-col justify-end text-white">
-                        <h2 className="text-4xl md:text-6xl font-bold mb-2">Spin & Win</h2>
-                        <h3 className="text-3xl md:text-5xl font-bold mb-4">Jackpot Slots</h3>
-                        <p className="text-md md:text-lg mb-4">Free Credit K88 Bonus</p>
+                        <h2 className="text-4xl md:text-6xl font-bold mb-2">Free Credit K88 Bonus</h2>
+                        <h3 className="text-3xl md:text-5xl font-bold mb-4">Spin & Win</h3>
+                        <p className="text-md md:text-lg mb-4">Jackpot Slots</p>
                         <Button variant="destructive" size="lg" className="max-w-xs">
                             Register Now
                         </Button>
