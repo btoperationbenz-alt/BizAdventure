@@ -1,27 +1,22 @@
 import { Header } from '@/components/header';
-import { Onboarding } from '@/components/onboarding';
-import { TaskList } from '@/components/task-list';
-import { Leaderboard } from '@/components/leaderboard';
-import { Rewards } from '@/components/rewards';
-import { StrategyAdvisor } from '@/components/strategy-advisor';
-import { UserProfile } from '@/components/user-profile';
+import Image from 'next/image';
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <Header />
-      <main className="flex-1 container py-8 grid gap-8 grid-cols-1 lg:grid-cols-3 items-start">
-        <div className="lg:col-span-2 space-y-8">
-          <TaskList />
-          <StrategyAdvisor />
-        </div>
-        <div className="space-y-8">
-          <UserProfile />
-          <Leaderboard />
-          <Rewards />
+      <main className="flex-1 container py-8">
+        <div className="relative w-full rounded-lg overflow-hidden">
+          <Image
+            src="https://placehold.co/1200x400.png"
+            width={1200}
+            height={400}
+            alt="Hero Image"
+            className="object-cover w-full"
+            data-ai-hint="casino promotion"
+          />
         </div>
       </main>
-      <Onboarding />
     </div>
   );
 }
