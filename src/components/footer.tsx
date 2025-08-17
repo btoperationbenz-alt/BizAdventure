@@ -23,7 +23,7 @@ export function Footer() {
                 <div>
                     <h3 className="font-bold text-lg mb-4 text-white">Contact Us</h3>
                     <p>Address: Champion Parade, Port Moresby, Papua New Guinea</p>
-                    <p>Phone: 23336422</p>
+                    <p>Phone: 321 9876</p>
                     <p>Email: kaiyun66top@gmail.com</p>
                     <p className="mt-4">
                         Keyword Search: Wintru, Wintru Sports, Wintru Login, Wintru Official Site, Wintru Group Official, Wintru Group Hong Kong.
