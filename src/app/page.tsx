@@ -1,3 +1,7 @@
+
+"use client";
+
+import { useState } from 'react';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Button } from "@/components/ui/button";
@@ -19,6 +23,8 @@ import {
 } from "@/components/ui/accordion"
 
 export default function Home() {
+  const [activeTab, setActiveTab] = useState('SLOT');
+
   const newsArticles = [
     {
       date: { day: '16', month: 'Aug' },
@@ -77,6 +83,35 @@ export default function Home() {
       hint: 'soccer players challenge'
     },
   ];
+
+  const gameProjects = {
+    SLOT: {
+      title: 'WINTRU Game',
+      description: "Explore a universe of thrilling slot games with endless themes and exciting features. From classic fruit machines to modern video slots with immersive graphics and bonus rounds, there's a game for every taste. Spin the reels for a chance to win massive jackpots and enjoy a dynamic gaming experience.",
+      image: 'https://placehold.co/600x400.png',
+      hint: 'slot machine casino'
+    },
+    LIVE: {
+      title: 'WINTRU Live',
+      description: "Experience the thrill of a real casino from the comfort of your home. Our live dealer games feature professional croupiers, real-time streaming, and interactive chat. Play classic table games like Blackjack, Roulette, and Baccarat, and feel the authentic casino atmosphere.",
+      image: 'https://placehold.co/600x400.png',
+      hint: 'live casino dealer'
+    },
+    SPORT: {
+      title: 'WINTRU Sport',
+      description: "Bet on your favorite sports with the best odds. We cover a wide range of sports including football, basketball, tennis, and more. With live betting, you can place your bets as the action unfolds. Get in the game and win big with Wintru Sport.",
+      image: 'https://placehold.co/600x400.png',
+      hint: 'stadium soccer'
+    },
+    OTHER: {
+      title: 'WINTRU Other Games',
+      description: "Discover a variety of other exciting games. From lottery and keno to fishing games and other unique arcade-style options, there's always something new to try. Explore our collection and find your new favorite game.",
+      image: 'https://placehold.co/600x400.png',
+      hint: 'arcade games neon'
+    }
+  };
+
+  const currentProject = gameProjects[activeTab as keyof typeof gameProjects];
 
   return (
     <div className="flex flex-col min-h-screen bg-background">
@@ -263,19 +298,24 @@ export default function Home() {
                 <h2 className="text-3xl font-bold">Wintru Game Projects</h2>
             </div>
             <div className="flex flex-wrap gap-2 mb-6">
-                <Button variant="default">SLOT</Button>
-                <Button variant="outline">LIVE</Button>
-                <Button variant="outline">SPORT</Button>
-                <Button variant="outline">OTHER</Button>
+                {Object.keys(gameProjects).map((tab) => (
+                  <Button
+                    key={tab}
+                    variant={activeTab === tab ? 'default' : 'outline'}
+                    onClick={() => setActiveTab(tab)}
+                  >
+                    {tab}
+                  </Button>
+                ))}
             </div>
             <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="md:w-1/2">
-                    <Image src="https://placehold.co/600x400.png" alt="Wintru Game" width={600} height={400} className="rounded-lg" data-ai-hint="soccer players neymar ronaldo beckham" />
+                    <Image src={currentProject.image} alt={currentProject.title} width={600} height={400} className="rounded-lg" data-ai-hint={currentProject.hint} />
                 </div>
                 <div className="md:w-1/2">
-                    <h3 className="text-4xl font-bold mb-4 text-primary">WINTRU Game</h3>
+                    <h3 className="text-4xl font-bold mb-4 text-primary">{currentProject.title}</h3>
                     <p className="text-muted-foreground">
-                        Explore a universe of thrilling slot games with endless themes and exciting features. From classic fruit machines to modern video slots with immersive graphics and bonus rounds, there's a game for every taste. Spin the reels for a chance to win massive jackpots and enjoy a dynamic gaming experience.
+                        {currentProject.description}
                     </p>
                 </div>
             </div>
@@ -411,3 +451,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
