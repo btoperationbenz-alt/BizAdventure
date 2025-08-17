@@ -115,16 +115,12 @@ export default function Home() {
             <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
                     <Image src="https://placehold.co/1200x675.png" alt="Promotional banner" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female model finance app" />
-                    <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-start text-primary-foreground">
-                        <div className="w-full flex justify-between items-center">
-                            <div className="text-white">
-                                <h2 className="text-5xl md:text-7xl font-bold" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
-                            </div>
-                            <div className="hidden md:block bg-white/80 backdrop-blur-sm p-6 rounded-lg shadow-lg text-center text-foreground">
-                                <Button variant="destructive" size="lg" className="mt-4">
-                                    Register Now
-                                </Button>
-                            </div>
+                    <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-center text-primary-foreground">
+                        <div className="text-center text-white">
+                            <h2 className="text-5xl md:text-7xl font-bold mb-4" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
+                            <Button variant="destructive" size="default">
+                                Register Now
+                            </Button>
                         </div>
                     </div>
                 </CardContent>
