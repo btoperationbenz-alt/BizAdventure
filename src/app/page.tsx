@@ -260,7 +260,7 @@ export default function Home() {
         <div className="w-full max-w-4xl mt-12 text-left">
             <div className="flex items-center mb-6">
                 <ChevronRight className="h-8 w-8 text-primary" />
-                <h2 className="text-3xl font-bold">Wintru Sports Game Projects</h2>
+                <h2 className="text-3xl font-bold">Wintru Game Projects</h2>
             </div>
             <div className="flex flex-wrap gap-2 mb-6">
                 <Button variant="default">SLOT</Button>
@@ -270,10 +270,10 @@ export default function Home() {
             </div>
             <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="md:w-1/2">
-                    <Image src="https://placehold.co/600x400.png" alt="Wintru Sports" width={600} height={400} className="rounded-lg" data-ai-hint="soccer players neymar ronaldo beckham" />
+                    <Image src="https://placehold.co/600x400.png" alt="Wintru Game" width={600} height={400} className="rounded-lg" data-ai-hint="soccer players neymar ronaldo beckham" />
                 </div>
                 <div className="md:w-1/2">
-                    <h3 className="text-4xl font-bold mb-4 text-primary">WINTRU SPORTS</h3>
+                    <h3 className="text-4xl font-bold mb-4 text-primary">WINTRU Game</h3>
                     <p className="text-muted-foreground">
                         The highest odds in the sports betting industry, covering events from all over the world, offering diverse betting options like handicap, over/under, half-time/full-time, correct score, odd/even, total goals, and parlays. There are also animated live streams and video live streams, allowing you to easily experience the fun of betting on ball games.
                     </p>
