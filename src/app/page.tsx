@@ -8,7 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv, ChevronRight } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit } from 'lucide-react';
 import Image from "next/image";
 
 export default function Home() {
@@ -212,6 +212,51 @@ export default function Home() {
                         The highest odds in the sports betting industry, covering events from all over the world, offering diverse betting options like handicap, over/under, half-time/full-time, correct score, odd/even, total goals, and parlays. There are also animated live streams and video live streams, allowing you to easily experience the fun of betting on ball games.
                     </p>
                 </div>
+            </div>
+        </div>
+
+        <div className="w-full max-w-4xl mt-12 text-center bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg">
+            <div className="flex justify-center items-center gap-2 mb-6">
+                <Gift className="h-8 w-8 text-primary" />
+                <h2 className="text-3xl font-bold">Wintru Quality Services</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 px-8">
+                <Card className="bg-background/80">
+                    <CardContent className="flex flex-col items-center text-center p-6">
+                        <MonitorSmartphone className="h-12 w-12 text-primary mb-4" />
+                        <h3 className="text-xl font-bold mb-2">Multi-platform Support</h3>
+                        <p className="text-muted-foreground">
+                            Market-leading technology with a full suite of applications, allowing you to bet anytime, anywhere! 24/7 online customer service provides the most attentive and high-quality support.
+                        </p>
+                    </CardContent>
+                </Card>
+                <Card className="bg-background/80">
+                    <CardContent className="flex flex-col items-center text-center p-6">
+                        <ShieldCheck className="h-12 w-12 text-primary mb-4" />
+                        <h3 className="text-xl font-bold mb-2">Encrypted Security Management</h3>
+                        <p className="text-muted-foreground">
+                            Exclusively developed with 128-bit encryption technology and a strict security management system, ensuring your funds are fully protected, so you can enjoy gaming without worry.
+                        </p>
+                    </CardContent>
+                </Card>
+                <Card className="bg-background/80">
+                    <CardContent className="flex flex-col items-center text-center p-6">
+                        <Wallet className="h-12 w-12 text-primary mb-4" />
+                        <h3 className="text-xl font-bold mb-2">Fast Deposit & Withdrawal</h3>
+                        <p className="text-muted-foreground">
+                            The latest self-developed financial processing system achieves extremely fast deposits, withdrawals, and transfers, providing you with a first-class gaming experience and minimizing network delays.
+                        </p>
+                    </CardContent>
+                </Card>
+                <Card className="bg-background/80">
+                    <CardContent className="flex flex-col items-center text-center p-6">
+                        <Orbit className="h-12 w-12 text-primary mb-4" />
+                        <h3 className="text-xl font-bold mb-2">Massive Event Selection</h3>
+                        <p className="text-muted-foreground">
+                            We offer nearly a thousand exciting sports events daily, plus live dealer games, lotteries, and electronic games, providing a variety of entertainment options for the perfect gaming experience.
+                        </p>
+                    </CardContent>
+                </Card>
             </div>
         </div>
 
