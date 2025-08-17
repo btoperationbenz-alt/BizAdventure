@@ -93,6 +93,24 @@ export default function Home() {
             </p>
         </div>
 
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <h2 className="text-3xl font-bold mb-4">Wintru - A Trusted Name in Papua New Guinea</h2>
+
+            <p className="mb-4 text-muted-foreground">
+              In the highly competitive market of numerous online gaming brands, Wintru has always been considered a trusted and well-known entertainment venue in Papua New Guinea because:
+            </p>
+
+            <h3 className="text-2xl font-bold mb-3">Simple and Unique Wintru Interface</h3>
+
+            <p className="mb-4 text-muted-foreground">
+              The interface design of this gaming website is simple and easy to use, making it convenient for all players. The harmonious combination of color schemes and layout still demonstrates a first-class standard of online entertainment.
+            </p>
+            
+            <p className="text-muted-foreground">
+              The organization of promotional information and game catalogs ensures that the information is clear and neatly arranged, so even novice players can easily find and operate it without extra guidance.
+            </p>
+        </div>
+
       </main>
     </div>
   );
