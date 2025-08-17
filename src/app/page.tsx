@@ -121,7 +121,6 @@ export default function Home() {
                                 <h2 className="text-5xl md:text-7xl font-bold" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
                             </div>
                             <div className="hidden md:block bg-white/80 backdrop-blur-sm p-6 rounded-lg shadow-lg text-center text-foreground">
-                                <p className="font-bold text-lg">Get Ahead in Earnings</p>
                                 <Button variant="destructive" size="lg" className="mt-4">
                                     Register Now
                                 </Button>
