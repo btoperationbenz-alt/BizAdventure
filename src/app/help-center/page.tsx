@@ -10,17 +10,6 @@ export default function HelpCenterPage() {
       <Header />
       <main className="flex-1 container py-12">
         <div className="w-full max-w-4xl mx-auto">
-          <Card className="mb-12">
-            <CardHeader>
-              <CardTitle>Wintru Deposit Help</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-muted-foreground">
-                With a rich variety of games and attractive bonus ratios, Wintru has become a popular destination for betting enthusiasts. This is the result of continuous investment and innovation in this playground. However, there are still many people who do not know how to make a deposit in the simplest way. The following article will guide you through the deposit process easily, helping you get the best betting experience.
-              </p>
-            </CardContent>
-          </Card>
-
           <Card>
             <CardHeader>
               <CardTitle>How to Deposit at Wintru</CardTitle>
