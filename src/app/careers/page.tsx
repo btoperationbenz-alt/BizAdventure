@@ -8,7 +8,7 @@ const jobPostings = [
         title: "HR Specialist",
         details: {
             Gender: "Any",
-            Nationality: "China",
+            Nationality: "Any",
             Age: "21-35",
             "Probation Period": "Two months",
             Salary: "12-14K",
@@ -37,7 +37,7 @@ const jobPostings = [
         requirements: [
             "Strong execution skills, proactive in learning, and service-oriented.",
             "No large tattoos, no bad habits.",
-            "Direct hires from China with no work experience in the Philippines are preferred."
+            "Direct hires from any country with no work experience in the Philippines are preferred."
         ],
         responsibilities: [
             "Responsible for the company's administrative management services, mainly for office and vehicle management.",
@@ -52,7 +52,7 @@ const jobPostings = [
             "Working Hours": "9 hours/day, 4 days off/month",
             Gender: "Any",
             Age: "21-32",
-            Nationality: "China",
+            Nationality: "Any",
             Education: "University degree or higher",
             "Language Requirement": "Not required"
         },
