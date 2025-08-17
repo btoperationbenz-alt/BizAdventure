@@ -147,6 +147,25 @@ export default function Home() {
             </p>
         </div>
 
+        <div className="w-full max-w-4xl mt-12">
+            <Card>
+                <CardContent className="flex flex-col md:flex-row items-center justify-center p-0 relative rounded-lg bg-gray-100 dark:bg-gray-800 py-12">
+                   <div className="md:w-1/2 p-8 text-center md:text-left">
+                        <h2 className="text-3xl font-bold mb-4">Wintru Anniversary Celebration</h2>
+                        <p className="text-muted-foreground mb-6">
+                            Join the Wintru anniversary celebration with luxurious gifts and exciting events. Experience top-tier sports betting with Wintru Sports, IM Sports, and FB Sports. Your premier destination for online entertainment.
+                        </p>
+                         <Button variant="destructive" size="lg">
+                            Join the Fun
+                        </Button>
+                   </div>
+                   <div className="md:w-1/2">
+                        <Image src="https://placehold.co/600x400.png" alt="Wintru App" width={600} height={400} className="rounded-lg" data-ai-hint="mobile app casino" />
+                   </div>
+                </CardContent>
+            </Card>
+        </div>
+
       </main>
     </div>
   );
