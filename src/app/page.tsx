@@ -81,7 +81,7 @@ export default function Home() {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-8 flex flex-col justify-end text-white">
                         <h2 className="text-4xl md:text-6xl font-bold mb-2">Live Streamers</h2>
                         <h3 className="text-3xl md:text-5xl font-bold mb-4">Chat Online</h3>
-                        <p className="text-md md:text-lg mb-4">[ Event Recommendations, Match Analysis, Bet Slips, Live Co-streaming ]</p>
+                        <p className="text-md md:text-lg mb-4">Free Credit K88 Bonus</p>
                         <Button variant="destructive" size="lg" className="max-w-xs">
                             Wintru.bet
                         </Button>
