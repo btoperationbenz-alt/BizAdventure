@@ -8,7 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle, Newspaper } from 'lucide-react';
 import Image from "next/image";
 import {
   Accordion,
@@ -18,6 +18,65 @@ import {
 } from "@/components/ui/accordion"
 
 export default function Home() {
+  const newsArticles = [
+    {
+      date: { day: '16', month: 'Aug' },
+      title: 'Wintru In-Depth: A Thrilling Championship Battle',
+      description: 'A focus on the key match at Fratton Park...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'soccer player celebrating'
+    },
+    {
+      date: { day: '14', month: 'Aug' },
+      title: 'Exclusive Analysis: Crystal Palace\'s Tactical Shift',
+      description: 'Can De Boer turn the tide after a tough loss?...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'coach celebrating trophy'
+    },
+    {
+      date: { day: '14', month: 'Aug' },
+      title: 'Wintru Special: Euro 2024 Kit Panorama',
+      description: 'As the Euro 2024 approaches, we look at the designs...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'fans cheering stadium'
+    },
+    {
+      date: { day: '13', month: 'Aug' },
+      title: 'Sunderland\'s 5-0 Victory Over Southampton',
+      description: 'On this afternoon at the Stadium of Light, Sunderland used...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'soccer players action'
+    },
+    {
+      date: { day: '12', month: 'Aug' },
+      title: 'Tottenham Hotspur Midfield Dynamics Explored',
+      description: 'A deep dive into the tactics and player roles...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'team celebrating goal'
+    },
+    {
+      date: { day: '11', month: 'Aug' },
+      title: 'Chelsea\'s New Signing Makes an Impact',
+      description: 'The recent transfer is already proving his worth on the field...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'soccer player tackling'
+    },
+    {
+      date: { day: '10', month: 'Aug' },
+      title: 'A Look at International Football Rivalries',
+      description: 'Exploring the passion and history behind the world\'s biggest matches...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'soccer players intense'
+    },
+    {
+      date: { day: '09', month: 'Aug' },
+      title: 'Dramatic Finish in the Latest Derby',
+      description: 'A last-minute goal decides the heated contest between rivals...',
+      image: 'https://placehold.co/400x300.png',
+      hint: 'soccer players challenge'
+    },
+  ];
+
   return (
     <div className="flex flex-col min-h-screen bg-background">
       <Header />
@@ -311,6 +370,31 @@ export default function Home() {
             </Accordion>
         </div>
 
+        <div className="w-full max-w-6xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8">
+            <div className="flex justify-center items-center gap-2 mb-8">
+                <Newspaper className="h-8 w-8 text-primary" />
+                <h2 className="text-3xl font-bold text-center">Wintru Hot News</h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                {newsArticles.map((article, index) => (
+                    <Card key={index} className="overflow-hidden group">
+                        <CardContent className="p-0">
+                            <div className="relative">
+                                <Image src={article.image} alt={article.title} width={400} height={300} className="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105" data-ai-hint={article.hint} />
+                                <div className="absolute top-2 left-2 bg-black/50 text-white p-2 rounded-md text-center leading-none">
+                                    <p className="font-bold text-lg">{article.date.day}</p>
+                                    <p className="text-xs">{article.date.month}</p>
+                                </div>
+                            </div>
+                            <div className="p-4">
+                                <h3 className="font-bold text-lg mb-2 truncate">{article.title}</h3>
+                                <p className="text-muted-foreground text-sm">{article.description}</p>
+                            </div>
+                        </CardContent>
+                    </Card>
+                ))}
+            </div>
+        </div>
       </main>
     </div>
   );
