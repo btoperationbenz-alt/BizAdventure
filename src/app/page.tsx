@@ -275,7 +275,7 @@ export default function Home() {
                 <div className="md:w-1/2">
                     <h3 className="text-4xl font-bold mb-4 text-primary">WINTRU Game</h3>
                     <p className="text-muted-foreground">
-                        The highest odds in the sports betting industry, covering events from all over the world, offering diverse betting options like handicap, over/under, half-time/full-time, correct score, odd/even, total goals, and parlays. There are also animated live streams and video live streams, allowing you to easily experience the fun of betting on ball games.
+                        Explore a universe of thrilling slot games with endless themes and exciting features. From classic fruit machines to modern video slots with immersive graphics and bonus rounds, there's a game for every taste. Spin the reels for a chance to win massive jackpots and enjoy a dynamic gaming experience.
                     </p>
                 </div>
             </div>
