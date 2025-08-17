@@ -156,7 +156,7 @@ export default function Home() {
                             Join the Wintru anniversary celebration with luxurious gifts and exciting events. Experience top-tier sports betting with Wintru Sports, IM Sports, and FB Sports. Your premier destination for online entertainment.
                         </p>
                          <Button variant="destructive" size="lg">
-                            Join the Fun
+                            Register Now
                         </Button>
                    </div>
                    <div className="md:w-1/2">
@@ -175,6 +175,19 @@ export default function Home() {
             <h3 className="text-2xl font-bold mb-3">Wintru 24/7 Member Support</h3>
             <p className="text-muted-foreground">
                 When experiencing this betting platform, all questions or unexpected situations will be thoroughly resolved. The platform's customer service team operates 24/7, 365 days a year. The brand's team of consultants is composed of young, professional, and enthusiastic personnel. As the company has more than 10 years of experience in this field, all proposed solutions are the most optimal and effective.
+            </p>
+        </div>
+        
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <h2 className="text-3xl font-bold mb-4">Wintru Game - 2025's Most Eye-Catching High Prize Ratio</h2>
+            <p className="mb-4 text-muted-foreground">
+                Although this lottery section is a simulation based on traditional gameplay, the prize ratio is much higher. Statistics show that some players have already successfully won, earning millions in prizes.
+            </p>
+            <p className="mb-4 text-muted-foreground">
+                Additionally, the number of lottery games here is very rich, and the content is very diverse. The graphic design of the game rooms is beautiful and innovative. This makes it very interesting for players to participate, making it hard to leave.
+            </p>
+            <p className="text-muted-foreground">
+                Whether you like digital lottery, scratch cards, pyramid lotto, or other types of lottery games, your needs can be met here. Lottery betting is an excellent way to feel the excitement of betting while you wait for the results of sports events.
             </p>
         </div>
 
