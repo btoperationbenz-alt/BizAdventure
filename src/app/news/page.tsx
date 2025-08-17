@@ -8,6 +8,20 @@ import { ChevronRight } from 'lucide-react';
 
 const mainNews = [
     {
+        title: "Wintru Sports Focus - From the National League to the Championship: Wrexham's 'Las Vegas Tradition' Inspires a Triple Jump Miracle",
+        description: "In a decisive match in May 2024 [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "29 Jun",
+        hint: "wrexham owners celebrating",
+    },
+    {
+        title: "Wintru Sports In-depth Follow-up: Patrick Vieira to Coach Genoa, Serie A Welcomes a New Legendary Chapter",
+        description: "The 2024 Serie A season is turbulent, former [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "28 Jun",
+        hint: "genoa soccer team",
+    },
+    {
         title: "Wintru Sports In-depth Analysis: Sunderland's 5-0 Victory Over Southampton, Tactical Breakdown of an Unbeaten Run",
         description: "This afternoon at the Stadium of Light, Sunderland [...]",
         image: "https://placehold.co/150x100.png",
