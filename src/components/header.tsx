@@ -17,7 +17,6 @@ export function Header() {
           <Button asChild variant="link" className="text-foreground">
             <Link href="/careers">Wintru Careers</Link>
           </Button>
-          <Button variant="link" className="text-foreground">Download Wintru App</Button>
           <Button variant="link" className="text-foreground">Wintru News</Button>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
