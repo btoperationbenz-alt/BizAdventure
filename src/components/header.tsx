@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Briefcase } from "lucide-react";
+import { Briefcase, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Header() {
@@ -21,7 +21,7 @@ export function Header() {
             <Link href="/news">Wintru News</Link>
           </Button>
         </div>
-        <div className="flex flex-1 items-center justify-end space-x-2">
+        <div className="flex items-center justify-end space-x-2">
           <Button>Join Now</Button>
         </div>
       </div>

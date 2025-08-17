@@ -13,7 +13,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle, Newspaper, BookUser, LogIn, Headset } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle, Newspaper, BookUser, LogIn, Headset, Download } from 'lucide-react';
 import Image from "next/image";
 import {
   Accordion,
@@ -150,20 +150,20 @@ export default function Home() {
 
         <div className="w-full max-w-6xl grid grid-cols-1 md:grid-cols-4 gap-4">
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Cpu className="mr-2" />
-            Wintru PC Version
+            <Download className="mr-2" />
+            918KAYA Download Now
           </Button>
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Smartphone className="mr-2" />
-            Wintru Mobile Version
+            <Download className="mr-2" />
+            MEGAH5 Download Now
           </Button>
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <LogIn className="mr-2" />
-            Agent Login
+            <Download className="mr-2" />
+            VPOWER Download Now
           </Button>
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Headset className="mr-2" />
-            Online Customer Service
+            <Download className="mr-2" />
+            888KING Download Now
           </Button>
         </div>
 
