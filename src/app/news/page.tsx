@@ -9,21 +9,21 @@ import { ChevronRight } from 'lucide-react';
 const mainNews = [
     {
         title: "Wintru Sports Focus - From the National League to the Championship: Wrexham's 'Las Vegas Tradition' Inspires a Triple Jump Miracle",
-        description: "Discover the latest highlights and betting odds on Wintru Sport.",
+        description: "Spin the reels on our new Wrexham-themed slot and hit your own jackpot miracle.",
         image: "https://placehold.co/150x100.png",
         date: "29 Jun",
         hint: "wrexham owners celebrating",
     },
     {
         title: "Wintru Sports In-depth Follow-up: Patrick Vieira to Coach Genoa, Serie A Welcomes a New Legendary Chapter",
-        description: "Get in-depth analysis and place your bets on upcoming Serie A matches with Wintru Sport.",
+        description: "Celebrate Genoa's new chapter with our Serie A Legends slot game.",
         image: "https://placehold.co/150x100.png",
         date: "28 Jun",
         hint: "genoa soccer team",
     },
     {
         title: "Wintru Sports In-depth Analysis: Sunderland's 5-0 Victory Over Southampton, Tactical Breakdown of an Unbeaten Run",
-        description: "Explore tactical breakdowns and enjoy live betting on championship games at Wintru Sport.",
+        description: "Feel the thrill of victory with our Sunderland-themed slots. Big wins await!",
         image: "https://placehold.co/150x100.png",
         date: "13 Aug",
         hint: "sunderland soccer match",
