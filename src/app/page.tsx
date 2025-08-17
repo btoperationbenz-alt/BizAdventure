@@ -397,12 +397,12 @@ export default function Home() {
         </div>
 
         <div className="w-full max-w-4xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8 text-center">
-            <h2 className="text-3xl font-bold mb-6 text-primary">结语</h2>
+            <h2 className="text-3xl font-bold mb-6 text-primary">Conclusion</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto mb-2">
-                综上所述, Wintru 是一个全面、多功能的在线博彩平台, 为会员提供了丰富多样的投注选择。不论您是体育迷、线上赌博玩家还是彩票爱好者, 这里都有让您心满意足的游戏和投注项目。
+                In summary, Wintru is a comprehensive and versatile online betting platform that offers members a rich and diverse selection of betting options. Whether you are a sports fan, an online gambler, or a lottery enthusiast, you will find games and betting projects to your satisfaction here.
             </p>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-                而且, 通过其手机应用程序, 您可以随时随地参与投注, 轻松享受刺激和乐趣。
+                Moreover, through its mobile application, you can participate in betting anytime, anywhere, and easily enjoy the excitement and fun.
             </p>
         </div>
       </main>
