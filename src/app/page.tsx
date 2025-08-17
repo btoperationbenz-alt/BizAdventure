@@ -166,6 +166,18 @@ export default function Home() {
             </Card>
         </div>
 
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <h3 className="text-2xl font-bold mb-3">Wintru Fast Updates and Transaction Processing</h3>
+            <p className="mb-4 text-muted-foreground">
+                Fast updates and transaction processing are also one of the reasons why this website is always favored by users. It is said that this entertainment venue not only offers a variety of deposit and withdrawal methods, such as bank transfers, top-up cards, e-wallets, etc. The transaction processing speed on the system has also been optimized to be very fast. It usually only takes a few minutes for players to receive a completion notification.
+            </p>
+
+            <h3 className="text-2xl font-bold mb-3">Wintru 24/7 Member Support</h3>
+            <p className="text-muted-foreground">
+                When experiencing this betting platform, all questions or unexpected situations will be thoroughly resolved. The platform's customer service team operates 24/7, 365 days a year. The brand's team of consultants is composed of young, professional, and enthusiastic personnel. As the company has more than 10 years of experience in this field, all proposed solutions are the most optimal and effective.
+            </p>
+        </div>
+
       </main>
     </div>
   );
