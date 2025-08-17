@@ -83,7 +83,7 @@ export default function Home() {
                         <h3 className="text-3xl md:text-5xl font-bold mb-4">Jackpot Slots</h3>
                         <p className="text-md md:text-lg mb-4">Free Credit K88 Bonus</p>
                         <Button variant="destructive" size="lg" className="max-w-xs">
-                            Wintru.bet
+                            Register Now
                         </Button>
                     </div>
                 </CardContent>
