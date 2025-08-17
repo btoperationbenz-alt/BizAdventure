@@ -13,7 +13,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle, Newspaper, BookUser } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle, Newspaper, BookUser, LogIn, Headset } from 'lucide-react';
 import Image from "next/image";
 import {
   Accordion,
@@ -148,7 +148,7 @@ export default function Home() {
           <h2 className="text-2xl font-bold text-foreground">Wintru - Wintru Official Site - WINTRU GAMES</h2>
         </div>
 
-        <div className="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="w-full max-w-6xl grid grid-cols-1 md:grid-cols-4 gap-4">
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
             <Cpu className="mr-2" />
             Wintru PC Version
@@ -156,6 +156,14 @@ export default function Home() {
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
             <Smartphone className="mr-2" />
             Wintru Mobile Version
+          </Button>
+          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+            <LogIn className="mr-2" />
+            Agent Login
+          </Button>
+          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+            <Headset className="mr-2" />
+            Online Customer Service
           </Button>
         </div>
 
@@ -451,9 +459,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-
-    
-
-    
