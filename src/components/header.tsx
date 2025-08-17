@@ -10,15 +10,15 @@ export function Header() {
           <Briefcase className="h-6 w-6 mr-2 text-primary" />
           <Link href="/" className="font-bold text-lg">Wintru</Link>
         </div>
-        <div className="flex-1 items-center space-x-4 hidden md:flex">
-          <Button asChild variant="link" className="text-foreground">
-            <Link href="/help-center">Wintru Help Center</Link>
+        <div className="flex-1 flex items-center justify-center md:justify-start space-x-2 md:space-x-4">
+          <Button asChild variant="link" className="text-foreground text-xs md:text-sm px-1 md:px-4">
+            <Link href="/help-center">Help Center</Link>
           </Button>
-          <Button asChild variant="link" className="text-foreground">
-            <Link href="/careers">Wintru Careers</Link>
+          <Button asChild variant="link" className="text-foreground text-xs md:text-sm px-1 md:px-4">
+            <Link href="/careers">Careers</Link>
           </Button>
-          <Button asChild variant="link" className="text-foreground">
-            <Link href="/news">Wintru News</Link>
+          <Button asChild variant="link" className="text-foreground text-xs md:text-sm px-1 md:px-4">
+            <Link href="/news">News</Link>
           </Button>
         </div>
         <div className="flex items-center justify-end space-x-2">
