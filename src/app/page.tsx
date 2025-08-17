@@ -23,7 +23,7 @@ export default function Home() {
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative">
                   <Image src="https://placehold.co/1200x675.png" alt="Hero Image" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="business presentation" />
                   <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-4">
-                    <h1 className="text-4xl md:text-6xl font-bold">Wintru in Papua New Guinea</h1>
+                    <h1 className="text-4xl md:text-6xl font-bold">Welcome Papua New Guinea</h1>
                   </div>
                 </CardContent>
               </Card>
