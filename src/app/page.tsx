@@ -8,7 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone } from 'lucide-react';
+import { Cpu, Smartphone, Tv } from 'lucide-react';
 import Image from "next/image";
 
 export default function Home() {
@@ -75,6 +75,27 @@ export default function Home() {
               Recent statistics show that Wintru has always featured a large number of top-tier online games. Here, members can experience a variety of diverse games with rich features. The brand promises not only to provide users with a luxurious and unique entertainment space but also to offer generous returns after placing bets.
             </p>
         </div>
+        
+        <div className="w-full max-w-4xl mt-12">
+            <Card>
+                <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
+                    <Image src="https://placehold.co/1200x675.png" alt="Live Stream" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female streamer game" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-8 flex flex-col justify-end text-white">
+                        <h2 className="text-4xl md:text-6xl font-bold mb-2">Live Streamers</h2>
+                        <h3 className="text-3xl md:text-5xl font-bold mb-4">Chat Online</h3>
+                        <p className="text-md md:text-lg mb-4">[ Event Recommendations, Match Analysis, Bet Slips, Live Co-streaming ]</p>
+                        <Button variant="destructive" size="lg" className="max-w-xs">
+                            <Tv className="mr-2"/>
+                            Live Chat
+                        </Button>
+                    </div>
+                </CardContent>
+            </Card>
+            <p className="text-center text-muted-foreground mt-2">
+                Wintru Detailed Introduction
+            </p>
+        </div>
+
       </main>
     </div>
   );
