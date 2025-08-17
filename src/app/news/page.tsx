@@ -76,6 +76,27 @@ const mainNews = [
         image: "https://placehold.co/150x100.png",
         date: "07 Aug",
         hint: "ozil sanchez arsenal",
+    },
+    {
+        title: "Wintru Sports Authoritative Preview: Comprehensive analysis of the three major battles in League Two, a life-and-death derby for Boston United, and a key battle for Wrexham's promotion push.",
+        description: "As the League Two battles heat up this week, Wintru [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "04 Aug",
+        hint: "wrexham soccer match",
+    },
+    {
+        title: "Wintru Sports Full Coverage: Manchester City's 3-2 Comeback Win Over Fulham, Kovacic Scores Brace, Traore Misses Golden Chance",
+        description: "In this key Premier League match, Manchester City [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "03 Aug",
+        hint: "fulham soccer match",
+    },
+    {
+        title: "Wintru Sports Exclusive Tactical Analysis - Liverpool Defeats Arsenal to Advance to the League Cup Final! Jota's Double Shines at the Emirates",
+        description: "Liverpool defeated Arsenal at the Emirates Stadium to advance [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "02 Aug",
+        hint: "liverpool arsenal match",
     }
 ];
 
