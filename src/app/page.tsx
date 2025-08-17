@@ -144,8 +144,8 @@ export default function Home() {
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
                     <Image src="https://placehold.co/1200x675.png" alt="Live Stream" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female streamer game" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 md:p-8 flex flex-col justify-end text-white">
-                        <h2 className="text-2xl md:text-6xl font-bold mb-2">Free Credit K88 Bonus</h2>
-                        <h3 className="text-xl md:text-5xl font-bold mb-4">Spin & Win</h3>
+                        <h2 className="text-2xl md:text-5xl font-bold mb-2">Free Credit K88 Bonus</h2>
+                        <h3 className="text-xl md:text-4xl font-bold mb-4">Spin & Win</h3>
                         <p className="text-sm md:text-lg mb-4">Jackpot Slots</p>
                         <Button variant="destructive" size="lg" className="max-w-xs">
                             Register Now
@@ -394,6 +394,16 @@ export default function Home() {
                     </Card>
                 ))}
             </div>
+        </div>
+
+        <div className="w-full max-w-4xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8 text-center">
+            <h2 className="text-3xl font-bold mb-6 text-primary">结语</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto mb-2">
+                综上所述, Wintru 是一个全面、多功能的在线博彩平台, 为会员提供了丰富多样的投注选择。不论您是体育迷、线上赌博玩家还是彩票爱好者, 这里都有让您心满意足的游戏和投注项目。
+            </p>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+                而且, 通过其手机应用程序, 您可以随时随地参与投注, 轻松享受刺激和乐趣。
+            </p>
         </div>
       </main>
     </div>
