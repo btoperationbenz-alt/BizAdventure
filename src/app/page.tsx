@@ -130,6 +130,23 @@ export default function Home() {
             </p>
         </div>
 
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <h3 className="text-2xl font-bold mb-3">No Need to Worry About Security and Privacy</h3>
+            <p className="mb-4 text-muted-foreground">
+                When participating in online entertainment venues, identity security is always the primary concern for customers. Understanding this, Wintru has invested heavily and equipped itself with an advanced security system. All information provided by players to the platform is encrypted and protected by multiple layers. This ensures that personal account information will never be leaked.
+            </p>
+
+            <h3 className="text-2xl font-bold mb-3">Quality Games and Transparent Rewards</h3>
+            <p className="mb-4 text-muted-foreground">
+                Wintru's current game library comes from the world's leading game providers. In addition, before being offered to customers, these games have undergone rigorous review and multiple tests. After a player wins a bet, the bonus is immediately transferred to their account. There will be absolutely no irregular operations that would harm the rights and interests of members.
+            </p>
+
+            <h3 className="text-2xl font-bold mb-3">Wintru Mobile App Provides a Smooth Entertainment Experience</h3>
+            <p className="text-muted-foreground">
+                The platform has not only achieved success on its online website but has also successfully integrated its entertainment application onto mobile devices. These mobile application versions have not only been highly praised by expert teams but have also received a lot of positive feedback from many users. With just a few simple installation steps, players can access and experience it anytime, anywhere. The application is small in size and easy to download, ensuring that players will not experience lag or disconnection during entertainment.
+            </p>
+        </div>
+
       </main>
     </div>
   );
