@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Briefcase, Download } from "lucide-react";
+import { Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Header() {
@@ -8,7 +8,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex items-center">
           <Briefcase className="h-6 w-6 mr-2 text-primary" />
-          <span className="font-bold text-lg">Wintru</span>
+          <Link href="/" className="font-bold text-lg">Wintru</Link>
         </div>
         <div className="flex-1 items-center space-x-4 hidden md:flex">
           <Button asChild variant="link" className="text-foreground">
@@ -17,13 +17,12 @@ export function Header() {
           <Button asChild variant="link" className="text-foreground">
             <Link href="/careers">Wintru Careers</Link>
           </Button>
-          <Button variant="link" className="text-foreground">Wintru News</Button>
+          <Button asChild variant="link" className="text-foreground">
+            <Link href="/news">Wintru News</Link>
+          </Button>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          <Button variant="destructive">
-            <Download className="mr-2 h-4 w-4" />
-            Download App
-          </Button>
+          
         </div>
       </div>
     </header>

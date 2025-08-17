@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export function Footer() {
     return (
         <footer className="w-full bg-gray-800 text-gray-300 py-12">
@@ -31,19 +33,19 @@ export function Footer() {
                 </div>
             </div>
             <div className="container mx-auto mt-8 pt-8 border-t border-gray-700 text-center text-xs">
-                <div className="flex justify-center flex-wrap space-x-4">
-                    <span>Terms of Use</span>
-                    <span>Contact Us</span>
-                    <span>Privacy Policy</span>
-                    <span>Responsible Gaming</span>
-                    <span>FAQ</span>
-                    <span>Deposit Help</span>
-                    <span>Withdrawal Help</span>
-                    <span>Online Customer Service</span>
-                    <span>Agent Center</span>
-                    <span>Mobile App</span>
-                    <span>Careers</span>
-                    <span>Sitemap</span>
+                <div className="flex justify-center flex-wrap gap-x-4 gap-y-2">
+                    <Link href="#" className="hover:text-white">Terms of Use</Link>
+                    <Link href="#" className="hover:text-white">Contact Us</Link>
+                    <Link href="#" className="hover:text-white">Privacy Policy</Link>
+                    <Link href="#" className="hover:text-white">Responsible Gaming</Link>
+                    <Link href="#" className="hover:text-white">FAQ</Link>
+                    <Link href="/help-center" className="hover:text-white">Deposit Help</Link>
+                    <Link href="/help-center" className="hover:text-white">Withdrawal Help</Link>
+                    <Link href="#" className="hover:text-white">Online Customer Service</Link>
+                    <Link href="#" className="hover:text-white">Agent Center</Link>
+                    <Link href="#" className="hover:text-white">Mobile App</Link>
+                    <Link href="/careers" className="hover:text-white">Careers</Link>
+                    <Link href="#" className="hover:text-white">Sitemap</Link>
                 </div>
             </div>
         </footer>

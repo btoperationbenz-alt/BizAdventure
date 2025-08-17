@@ -1,0 +1,124 @@
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+import { Card, CardContent } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import Image from 'next/image';
+import Link from 'next/link';
+import { ChevronRight } from 'lucide-react';
+
+const mainNews = [
+    {
+        title: "Wintru Sports In-depth Analysis of Championship Battle - Callum Lang's 4 Goals Help Portsmouth Comeback Against Coventry",
+        description: "A Championship focus at Fratton Park [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "14 Aug",
+        hint: "soccer player celebrating",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Analysis - Crystal Palace's Tactical Revolution: Can De Boer Turn the Tide?",
+        description: "Crystal Palace lost 0-1 in the 4th round of the Premier League on Sunday [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "14 Aug",
+        hint: "manager holding trophy",
+    },
+    {
+        title: "Wintru Sports In-depth Column - Euro 2024 Kits Panorama: Design Concepts, Cultural Connotations, and Tech Highlights of the 24 Teams",
+        description: "A comprehensive look at the jerseys for Euro 2024.",
+        image: "https://placehold.co/150x100.png",
+        date: "14 Aug",
+        hint: "fans cheering stadium",
+    }
+];
+
+const sidebarHotNews = [
+    {
+        title: "Wintru Sports In-depth Analysis of Championship Battle - Callum Lang's 4 Goals Help Portsmouth Comeback Against Coventry",
+        image: "https://placehold.co/80x60.png",
+        hint: "soccer player red jersey",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Analysis - Crystal Palace's Tactical Revolution: Can De Boer Turn the Tide?",
+        image: "https://placehold.co/80x60.png",
+        hint: "manager with trophy",
+    },
+    {
+        title: "Wintru Sports In-depth Column - Euro 2024 Kits Panorama",
+        image: "https://placehold.co/80x60.png",
+        hint: "soccer jerseys displayed",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Analysis: Sunderland",
+        image: "https://placehold.co/80x60.png",
+        hint: "sunderland stadium",
+    },
+];
+
+export default function NewsPage() {
+  return (
+    <div className="flex flex-col min-h-screen bg-background">
+      <Header />
+      <main className="flex-1 container py-12">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          
+          {/* Main Content */}
+          <div className="md:col-span-3 space-y-6">
+            <h1 className="text-3xl font-bold border-b pb-4">Wintru News</h1>
+            {mainNews.map((article, index) => (
+              <Card key={index} className="flex flex-col md:flex-row items-center">
+                <div className="relative p-4">
+                    <Image src={article.image} alt={article.title} width={150} height={100} className="rounded-md" data-ai-hint={article.hint} />
+                    <div className="absolute top-0 left-0 bg-black/50 text-white text-xs p-1 m-4 rounded-md text-center leading-none">
+                        <p className="font-bold">{article.date.split(' ')[0]}</p>
+                        <p>{article.date.split(' ')[1]}</p>
+                    </div>
+                </div>
+                <CardContent className="p-4 flex-1">
+                  <h2 className="text-xl font-bold mb-2 hover:text-primary transition-colors">
+                    <Link href="#">{article.title}</Link>
+                  </h2>
+                  <p className="text-muted-foreground">{article.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          {/* Sidebar */}
+          <div className="md:col-span-1 space-y-8">
+            <Card>
+              <CardContent className="p-4">
+                <h3 className="font-bold text-lg mb-4">Wintru Game Projects</h3>
+                <ul className="space-y-2 text-sm">
+                  <li className="flex justify-between items-center hover:text-primary cursor-pointer">
+                    <span>Wintru</span> <ChevronRight className="h-4 w-4" />
+                  </li>
+                  <li className="hover:text-primary cursor-pointer"><Link href="/help-center">Deposit & Withdrawal Help</Link></li>
+                  <li className="hover:text-primary cursor-pointer"><Link href="/careers">Wintru Careers</Link></li>
+                  <li className="hover:text-primary cursor-pointer"><Link href="#">Download Wintru App</Link></li>
+                  <li className="hover:text-primary cursor-pointer"><Link href="#">Wintru Information</Link></li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-4">
+                <h3 className="font-bold text-lg mb-4">Wintru Hot News</h3>
+                <div className="space-y-4">
+                  {sidebarHotNews.map((item, index) => (
+                    <div key={index} className="flex items-center gap-4">
+                      <Image src={item.image} alt={item.title} width={80} height={60} className="rounded-md" data-ai-hint={item.hint} />
+                      <p className="text-sm font-medium hover:text-primary transition-colors">
+                        <Link href="#">{item.title}</Link>
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+        </div>
+      </main>
+      <Footer />
+    </div>
+  );
+}
