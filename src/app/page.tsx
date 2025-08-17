@@ -118,9 +118,7 @@ export default function Home() {
                     <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-start text-primary-foreground">
                         <div className="w-full flex justify-between items-center">
                             <div className="text-white">
-                                <h2 className="text-5xl md:text-7xl font-bold" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Balance Boost</h2>
-                                <h3 className="text-4xl md:text-6xl font-bold" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Leading the Way</h3>
-                                <p className="text-lg md:text-xl mt-4" style={{ textShadow: '1px 1px 2px rgba(0,0,0,0.5)' }}>Up to 12% Interest, Unlimited Earnings</p>
+                                <h2 className="text-5xl md:text-7xl font-bold" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
                             </div>
                             <div className="hidden md:block bg-white/80 backdrop-blur-sm p-6 rounded-lg shadow-lg text-center text-foreground">
                                 <p className="font-bold text-lg">Get Ahead in Earnings</p>
