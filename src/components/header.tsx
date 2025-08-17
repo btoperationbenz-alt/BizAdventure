@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Briefcase, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -10,7 +11,9 @@ export function Header() {
           <span className="font-bold text-lg">Wintru</span>
         </div>
         <div className="flex-1 items-center space-x-4 hidden md:flex">
-          <Button variant="link" className="text-foreground">Wintru Help Center</Button>
+          <Button asChild variant="link" className="text-foreground">
+            <Link href="/help-center">Wintru Help Center</Link>
+          </Button>
           <Button variant="link" className="text-foreground">Wintru Careers</Button>
           <Button variant="link" className="text-foreground">Download Wintru App</Button>
           <Button variant="link" className="text-foreground">Wintru News</Button>
