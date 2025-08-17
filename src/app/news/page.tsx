@@ -22,6 +22,27 @@ const mainNews = [
         hint: "soccer players celebrating goal",
     },
     {
+        title: "Wintru Sports Focus: Nottingham Forest defeats Bristol City 2-0 at home, young midfield duo controls the rhythm",
+        description: "In this round of the Championship focus battle, Nottingham Forest [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "11 Aug",
+        hint: "soccer player blue jersey",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Analysis: Manchester Derby Showdown, Manchester United's Glory and Challenge at Home against Manchester City",
+        description: "As the Premier League season enters a key stage, Wintru [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "10 Aug",
+        hint: "manchester derby players",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Report on Career Moves and Wolves' Portuguese Strategy: A Full Analysis of Goalkeeper Rui Patrício Joining Wolves",
+        description: "In the 2025 summer transfer window, Portuguese [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "09 Aug",
+        hint: "goalkeeper action shot",
+    },
+    {
         title: "Wintru Sports In-depth Analysis of Championship Battle - Callum Lang's 4 Goals Help Portsmouth Comeback Against Coventry",
         description: "A Championship focus at Fratton Park [...]",
         image: "https://placehold.co/150x100.png",
@@ -132,7 +153,6 @@ export default function NewsPage() {
                   </li>
                   <li className="hover:text-primary cursor-pointer"><Link href="/help-center">Deposit & Withdrawal Help</Link></li>
                   <li className="hover:text-primary cursor-pointer"><Link href="/careers">Wintru Careers</Link></li>
-                  <li className="hover:text-primary cursor-pointer"><Link href="#">Download Wintru App</Link></li>
                   <li className="hover:text-primary cursor-pointer"><Link href="#">Wintru Information</Link></li>
                 </ul>
               </CardContent>
