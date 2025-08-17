@@ -26,7 +26,7 @@ export function Footer() {
                     <p>Phone: 321 9876</p>
                     <p>Email: btoperation.benz@gmail.com</p>
                     <p className="mt-4">
-                        Keyword Search: Wintru, Wintru Sports, Wintru Login, Wintru Official Site, Wintru Group Official, Wintru Group Hong Kong.
+                        Keyword Search: Wintru, Wintru Sports, Wintru Login, Wintru SLOT, Wintru LIVE, Wintru Free Credit.
                     </p>
                 </div>
             </div>
