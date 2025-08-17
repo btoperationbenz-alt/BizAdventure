@@ -123,7 +123,7 @@ export default function Home() {
                             <div className="hidden md:block bg-white/80 backdrop-blur-sm p-6 rounded-lg shadow-lg text-center text-foreground">
                                 <p className="font-bold text-lg">Get Ahead in Earnings</p>
                                 <Button variant="destructive" size="lg" className="mt-4">
-                                    Withdraw Now
+                                    Register Now
                                 </Button>
                             </div>
                         </div>
