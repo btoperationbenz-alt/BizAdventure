@@ -14,13 +14,10 @@ export function Footer() {
                 <div>
                     <h3 className="font-bold text-lg mb-4 text-white">Wintru Game Projects</h3>
                     <ul className="space-y-2">
-                        <li><a href="#" className="hover:text-white">Wintru Sports</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru Lottery</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru E-Sports</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru Electronics</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru Live Casino</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru Chess & Card</a></li>
-                        <li><a href="#" className="hover:text-white">Wintru Entertainment</a></li>
+                        <li><a href="#" className="hover:text-white">Wintru SLOT</a></li>
+                        <li><a href="#" className="hover:text-white">Wintru LIVE</a></li>
+                        <li><a href="#" className="hover:text-white">Wintru SPORT</a></li>
+                        <li><a href="#" className="hover:text-white">Wintru OTHER</a></li>
                     </ul>
                 </div>
                 <div>
