@@ -8,8 +8,14 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight, Gift, MonitorSmartphone, ShieldCheck, Wallet, Orbit, HelpCircle } from 'lucide-react';
 import Image from "next/image";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion"
 
 export default function Home() {
   return (
@@ -258,6 +264,51 @@ export default function Home() {
                     </CardContent>
                 </Card>
             </div>
+        </div>
+
+        <div className="w-full max-w-4xl mt-12 bg-gray-50 dark:bg-gray-800/20 py-12 rounded-lg px-4 md:px-8">
+            <div className="flex justify-center items-center gap-2 mb-6">
+                <HelpCircle className="h-8 w-8 text-primary" />
+                <h2 className="text-3xl font-bold text-center">Wintru - Customer FAQ</h2>
+            </div>
+            <Accordion type="single" collapsible className="w-full">
+              <AccordionItem value="item-1">
+                <AccordionTrigger>1. Is it safe to play at Wintru?</AccordionTrigger>
+                <AccordionContent>
+                  Yes, Wintru is a legally licensed and regulated online gaming platform. We use advanced encryption technology to protect your personal information and funds, ensuring a safe and fair gaming environment.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-2">
+                <AccordionTrigger>2. Are there age restrictions for playing games at Wintru?</AccordionTrigger>
+                <AccordionContent>
+                  Yes, you must be at least 18 years old (or the legal age in your jurisdiction) to register and play on our platform. We strictly enforce age verification to prevent underage gaming.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-3">
+                <AccordionTrigger>3. Do I need to enter my real name in my account?</AccordionTrigger>
+                <AccordionContent>
+                  Yes, for security and regulatory compliance, you are required to use your real name for account registration. This ensures the security of your funds during deposits and withdrawals.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-4">
+                <AccordionTrigger>4. What should I do if I forget my password?</AccordionTrigger>
+                <AccordionContent>
+                  If you forget your password, you can use the "Forgot Password" feature on the login page. Follow the instructions to reset your password via your registered email or phone number. If you encounter any issues, our 24/7 customer support is available to assist you.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-5">
+                <AccordionTrigger>5. I have an account and have deposited money, can I get it back?</AccordionTrigger>
+                <AccordionContent>
+                   You can request a withdrawal at any time. Our system processes withdrawal requests quickly. Please ensure that your account information is accurate and that you have met any applicable bonus wagering requirements.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="item-6">
+                <AccordionTrigger>6. What if my deposit or withdrawal is flagged by risk control?</AccordionTrigger>
+                <AccordionContent>
+                  Our risk control system is in place to protect your account security. If a transaction is flagged, it may be due to unusual activity. Please contact our 24/7 customer support immediately, and they will help you resolve the issue.
+                </AccordionContent>
+              </AccordionItem>
+            </Accordion>
         </div>
 
       </main>
