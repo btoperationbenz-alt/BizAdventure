@@ -10,10 +10,6 @@ export default function HelpCenterPage() {
       <Header />
       <main className="flex-1 container py-12">
         <div className="w-full max-w-4xl mx-auto">
-          <div className="text-center py-8">
-            <h1 className="text-4xl font-bold mb-4 border-b pb-4">Wintru Help Center</h1>
-          </div>
-
           <Card className="mb-12">
             <CardHeader>
               <CardTitle>Wintru Deposit Help</CardTitle>
