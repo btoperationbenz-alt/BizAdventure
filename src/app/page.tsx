@@ -197,13 +197,10 @@ export default function Home() {
                 <h2 className="text-3xl font-bold">Wintru Sports Game Projects</h2>
             </div>
             <div className="flex flex-wrap gap-2 mb-6">
-                <Button variant="default">Sports Events</Button>
-                <Button variant="outline">Live Entertainment</Button>
-                <Button variant="outline">Chess & Card Games</Button>
-                <Button variant="outline">Esports</Button>
-                <Button variant="outline">Lottery Betting</Button>
-                <Button variant="outline">Electronic Games</Button>
-                <Button variant="outline">Entertainment Games</Button>
+                <Button variant="default">SLOT</Button>
+                <Button variant="outline">LIVE</Button>
+                <Button variant="outline">SPORT</Button>
+                <Button variant="outline">OTHER</Button>
             </div>
             <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="md:w-1/2">
