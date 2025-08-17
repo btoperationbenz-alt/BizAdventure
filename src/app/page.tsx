@@ -59,6 +59,22 @@ export default function Home() {
             Wintru Mobile Version
           </Button>
         </div>
+
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <p className="text-muted-foreground mb-8">
+              Wintru has become a leading player in the entertainment market in recent years. So, what about the quality and reputation of our brand? Read the detailed and objective review below to help you make an informed choice!
+            </p>
+
+            <h2 className="text-3xl font-bold mb-4">Wintru - An Introduction to Online Gaming</h2>
+
+            <p className="mb-4 text-muted-foreground">
+              Wintru is an entertainment brand created by the M.A.N Entertainment group, currently attracting significant attention in Papua New Guinea. Since its launch, the brand has obtained a legal operating license issued by the Philippine government and has also received the Safe Gaming Certification from the Asian Gaming and Entertainment Supervisory Committee (NCGAC).
+            </p>
+
+            <p className="text-muted-foreground">
+              Recent statistics show that Wintru has always featured a large number of top-tier online games. Here, members can experience a variety of diverse games with rich features. The brand promises not only to provide users with a luxurious and unique entertainment space but also to offer generous returns after placing bets.
+            </p>
+        </div>
       </main>
     </div>
   );
