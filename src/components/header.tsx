@@ -10,15 +10,15 @@ export function Header() {
           <span className="font-bold text-lg">Wintru</span>
         </div>
         <div className="flex-1 items-center space-x-4 hidden md:flex">
-          <Button variant="link" className="text-foreground">充值提款帮助</Button>
-          <Button variant="link" className="text-foreground">开云体育招聘</Button>
-          <Button variant="link" className="text-foreground">开云体育下载APP</Button>
-          <Button variant="link" className="text-foreground">开云体育资讯</Button>
+          <Button variant="link" className="text-foreground">Help Center</Button>
+          <Button variant="link" className="text-foreground">Wintru Careers</Button>
+          <Button variant="link" className="text-foreground">Download Wintru App</Button>
+          <Button variant="link" className="text-foreground">Wintru News</Button>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
           <Button variant="destructive">
             <Download className="mr-2 h-4 w-4" />
-            下载APP
+            Download App
           </Button>
         </div>
       </div>
