@@ -22,7 +22,7 @@ export function Header() {
           </Button>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          
+          <Button>Join Now</Button>
         </div>
       </div>
     </header>
