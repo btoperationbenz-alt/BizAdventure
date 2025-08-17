@@ -85,14 +85,13 @@ export default function Home() {
                         <h3 className="text-3xl md:text-5xl font-bold mb-4">Chat Online</h3>
                         <p className="text-md md:text-lg mb-4">[ Event Recommendations, Match Analysis, Bet Slips, Live Co-streaming ]</p>
                         <Button variant="destructive" size="lg" className="max-w-xs">
-                            <Tv className="mr-2"/>
-                            Live Chat
+                            Wintru.bet
                         </Button>
                     </div>
                 </CardContent>
             </Card>
             <p className="text-center text-muted-foreground mt-2">
-                Wintru Detailed Introduction
+                Wintru in Papua New Guinea
             </p>
         </div>
 
