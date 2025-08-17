@@ -8,6 +8,20 @@ import { ChevronRight } from 'lucide-react';
 
 const mainNews = [
     {
+        title: "Wintru Sports In-depth Analysis: Sunderland's 5-0 Victory Over Southampton, Tactical Breakdown of an Unbeaten Run",
+        description: "This afternoon at the Stadium of Light, Sunderland [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "13 Aug",
+        hint: "sunderland soccer match",
+    },
+    {
+        title: "Wintru Sports In-depth Analysis - Arsenal's Forward Crisis: Jesus's Injury Sparks Transfer Market Chain Reaction",
+        description: "Arsenal manager Arteta in North London on Wednesday [...]",
+        image: "https://placehold.co/150x100.png",
+        date: "12 Aug",
+        hint: "soccer players celebrating goal",
+    },
+    {
         title: "Wintru Sports In-depth Analysis of Championship Battle - Callum Lang's 4 Goals Help Portsmouth Comeback Against Coventry",
         description: "A Championship focus at Fratton Park [...]",
         image: "https://placehold.co/150x100.png",
@@ -31,6 +45,31 @@ const mainNews = [
 ];
 
 const sidebarHotNews = [
+    {
+        title: "Wintru Sports Focus: Nottingham Forest defeats Bristol City 2-0 at home, young midfield duo controls the rhythm",
+        image: "https://placehold.co/80x60.png",
+        hint: "nottingham forest team",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Analysis: Manchester Derby Showdown, Manchester United's Glory and Challenge at Home against Manchester City",
+        image: "https://placehold.co/80x60.png",
+        hint: "manchester derby action",
+    },
+    {
+        title: "Wintru Sports Exclusive In-depth Report on Career Moves and Wolves' Portuguese Strategy: A Full Analysis of Goalkeeper Rui Patrício Joining Wolves",
+        image: "https://placehold.co/80x60.png",
+        hint: "goalkeeper diving save",
+    },
+    {
+        title: "Wintru Sports In-depth Interpretation - A Tough Match at the Emirates Stadium! Arsenal's home momentum is strong, can Declan Rice's long shot change the game?",
+        image: "https://placehold.co/80x60.png",
+        hint: "soccer player powerful shot"
+    },
+    {
+        title: "Wintru Sports Exclusive Analysis - Arsenal's 3-0 Thrashing of Manchester United: Sanchez and Özil's 'Tactical Masterclass' Victory",
+        image: "https://placehold.co/80x60.png",
+        hint: "arsenal vs manchester united",
+    },
     {
         title: "Wintru Sports In-depth Analysis of Championship Battle - Callum Lang's 4 Goals Help Portsmouth Comeback Against Coventry",
         image: "https://placehold.co/80x60.png",
