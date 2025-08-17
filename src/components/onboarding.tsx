@@ -20,12 +20,12 @@ import {
 } from "@/components/ui/dialog";
 import { Briefcase, Target, Users, Lightbulb } from "lucide-react";
 
-const ONBOARDING_KEY = "bizadventure_onboarding_complete";
+const ONBOARDING_KEY = "wintru_onboarding_complete";
 
 const steps = [
   {
     icon: <Briefcase className="h-12 w-12 text-primary" />,
-    title: "Welcome to BizAdventure!",
+    title: "Welcome to Wintru!",
     description: "Your journey to build a business empire starts now. Let's walk through the basics.",
     image: "https://placehold.co/400x300.png",
     hint: "business meeting"

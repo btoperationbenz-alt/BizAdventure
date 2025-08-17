@@ -7,7 +7,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex items-center">
           <Briefcase className="h-6 w-6 mr-2 text-primary" />
-          <span className="font-bold text-lg">BizAdventure</span>
+          <span className="font-bold text-lg">Wintru</span>
         </div>
         <div className="flex-1 items-center space-x-4 hidden md:flex">
           <Button variant="link" className="text-foreground">充值提款帮助</Button>
