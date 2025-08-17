@@ -8,7 +8,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Cpu, Smartphone, Tv } from 'lucide-react';
+import { Cpu, Smartphone, Tv, ChevronRight } from 'lucide-react';
 import Image from "next/image";
 
 export default function Home() {
@@ -189,6 +189,33 @@ export default function Home() {
             <p className="text-muted-foreground">
                 Whether you like digital lottery, scratch cards, pyramid lotto, or other types of lottery games, your needs can be met here. Lottery betting is an excellent way to feel the excitement of betting while you wait for the results of sports events.
             </p>
+        </div>
+
+        <div className="w-full max-w-4xl mt-12 text-left">
+            <div className="flex items-center mb-6">
+                <ChevronRight className="h-8 w-8 text-primary" />
+                <h2 className="text-3xl font-bold">Wintru Sports Game Projects</h2>
+            </div>
+            <div className="flex flex-wrap gap-2 mb-6">
+                <Button variant="default">Sports Events</Button>
+                <Button variant="outline">Live Entertainment</Button>
+                <Button variant="outline">Chess & Card Games</Button>
+                <Button variant="outline">Esports</Button>
+                <Button variant="outline">Lottery Betting</Button>
+                <Button variant="outline">Electronic Games</Button>
+                <Button variant="outline">Entertainment Games</Button>
+            </div>
+            <div className="flex flex-col md:flex-row gap-8 items-center">
+                <div className="md:w-1/2">
+                    <Image src="https://placehold.co/600x400.png" alt="Wintru Sports" width={600} height={400} className="rounded-lg" data-ai-hint="soccer players neymar ronaldo beckham" />
+                </div>
+                <div className="md:w-1/2">
+                    <h3 className="text-4xl font-bold mb-4 text-primary">WINTRU SPORTS</h3>
+                    <p className="text-muted-foreground">
+                        The highest odds in the sports betting industry, covering events from all over the world, offering diverse betting options like handicap, over/under, half-time/full-time, correct score, odd/even, total goals, and parlays. There are also animated live streams and video live streams, allowing you to easily experience the fun of betting on ball games.
+                    </p>
+                </div>
+            </div>
         </div>
 
       </main>
