@@ -31,7 +31,7 @@ export function Footer() {
                 </div>
             </div>
             <div className="container mx-auto mt-8 pt-8 border-t border-gray-700 text-center text-xs">
-                <div className="flex justify-center space-x-4">
+                <div className="flex justify-center flex-wrap space-x-4">
                     <a href="#" className="hover:text-white">Terms of Use</a>
                     <a href="#" className="hover:text-white">Contact Us</a>
                     <a href="#" className="hover:text-white">Privacy Policy</a>
