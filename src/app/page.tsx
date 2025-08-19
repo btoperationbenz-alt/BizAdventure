@@ -122,7 +122,7 @@ export default function Home() {
             <CarouselItem>
               <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative">
-                  <Image src="https://placehold.co/1200x675.png" alt="Hero Image" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="business presentation" />
+                  <Image src="https://placehold.co/1200x675.png" alt="Hero Image" fill className="rounded-lg object-cover" data-ai-hint="business presentation" />
                   <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-4">
                     <h1 className="text-4xl md:text-6xl font-bold">Welcome Papua New Guinea</h1>
                   </div>
@@ -132,7 +132,7 @@ export default function Home() {
             <CarouselItem>
                <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative">
-                  <Image src="https://placehold.co/1200x675.png" alt="Feature Image" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="corporate office" />
+                  <Image src="https://placehold.co/1200x675.png" alt="Feature Image" fill className="rounded-lg object-cover" data-ai-hint="corporate office" />
                    <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-4">
                     <h1 className="text-4xl md:text-6xl font-bold">To join Wintru</h1>
                   </div>
@@ -186,7 +186,7 @@ export default function Home() {
         <div className="w-full max-w-4xl mt-12">
             <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
-                    <Image src="https://placehold.co/1200x675.png" alt="Live Stream" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female streamer game" />
+                    <Image src="https://placehold.co/1200x675.png" alt="Live Stream" fill className="rounded-lg object-cover" data-ai-hint="female streamer game" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 md:p-8 flex flex-col justify-end text-white">
                         <h2 className="text-2xl md:text-4xl font-bold mb-2">Free Credit K88 Bonus</h2>
                         <h3 className="text-xl md:text-3xl font-bold mb-4">Spin & Win</h3>
@@ -223,7 +223,7 @@ export default function Home() {
         <div className="w-full max-w-4xl mt-12">
             <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
-                    <Image src="https://placehold.co/1200x675.png" alt="Promotional banner" layout="fill" objectFit="cover" className="rounded-lg" data-ai-hint="female model finance app" />
+                    <Image src="https://placehold.co/1200x675.png" alt="Promotional banner" fill className="rounded-lg object-cover" data-ai-hint="female model finance app" />
                     <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-center text-primary-foreground">
                         <div className="text-center text-white">
                             <h2 className="text-5xl md:text-7xl font-bold mb-4" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
