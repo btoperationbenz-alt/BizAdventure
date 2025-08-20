@@ -25,7 +25,7 @@ export default function HelpCenterPage() {
               <CardTitle>How to Deposit at Wintru</CardTitle>
             </CardHeader>
             <CardContent>
-                <Image src="https://storage.googleapis.com/stablediffusion-temp/1a58498d-a489-4977-b999-e67f08e404b9.png" alt="Deposit steps" width={1024} height={512} className="rounded-lg border" data-ai-hint="online casino interface" />
+                <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755680057/Screenshot_2025-08-17_161325_k6jt0i.png" alt="Deposit steps" width={1024} height={512} className="rounded-lg border" data-ai-hint="online casino interface" />
                 <div className="mt-4 space-y-4 text-muted-foreground">
                     <p>
                         To deposit funds, simply log in to your account and click the prominent green <strong>DEPOSIT</strong> button on the main screen. This will take you to the payment page where you can select your preferred payment method.
