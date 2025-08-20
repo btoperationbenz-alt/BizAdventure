@@ -166,10 +166,12 @@ export default function Home() {
               VPOWER Download Now
             </Button>
           </Link>
-          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Download className="mr-2" />
-            888KING Download Now
-          </Button>
+          <Link href="https://cr.go888king.com" target="_blank" className="w-full">
+            <Button variant="outline" className="h-16 w-full text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+              <Download className="mr-2" />
+              888KING Download Now
+            </Button>
+          </Link>
         </div>
 
         <div className="w-full max-w-4xl mt-12 text-left">
