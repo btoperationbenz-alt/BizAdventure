@@ -100,7 +100,7 @@ export default function Home() {
     SPORT: {
       title: 'WINTRU Sport',
       description: "Bet on your favorite sports with the best odds. We cover a wide range of sports including football, basketball, tennis, and more. With live betting, you can place your bets as the action unfolds. Get in the game and win big with Wintru Sport.",
-      image: 'https://placehold.co/600x400.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676195/raw_y9xec1.png',
       hint: 'stadium soccer'
     },
     OTHER: {
