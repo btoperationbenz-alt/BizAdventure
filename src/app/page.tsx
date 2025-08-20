@@ -72,7 +72,7 @@ export default function Home() {
       date: { day: '12', month: 'Aug' },
       title: 'Wintru VIP Program: Exclusive Rewards Await',
       description: 'Learn about the perks and benefits of becoming a Wintru VIP member today.',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678943/raw_rdtrk0.png',
       hint: 'luxury lifestyle rewards'
     },
     {
