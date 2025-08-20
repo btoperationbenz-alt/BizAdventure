@@ -318,7 +318,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="md:w-1/2">
-                    <Image src={currentProject.image} alt={currentProject.title} width={600} height={400} className="rounded-lg" data-ai-hint={currentProject.hint} />
+                    <Image src={currentProject.image} alt={currentProject.title} width={600} height={400} className="rounded-lg object-contain" data-ai-hint={currentProject.hint} />
                 </div>
                 <div className="md:w-1/2">
                     <h3 className="text-4xl font-bold mb-4 text-primary">{currentProject.title}</h3>
@@ -459,3 +459,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
