@@ -44,7 +44,7 @@ export default function Home() {
       date: { day: '16', month: 'Aug' },
       title: 'Get Ready for the Wintru Sports Super Weekend',
       description: 'Boosted odds and special promotions on all major league games this weekend. Don\'t miss out!',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678572/raw_p3yrsv.png',
       hint: 'stadium lights night'
     },
     {
