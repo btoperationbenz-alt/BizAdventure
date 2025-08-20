@@ -17,7 +17,7 @@ const mainNews = [
     {
         title: "Wintru Slots In-depth Follow-up: Patrick Vieira to Coach Genoa, Serie A Welcomes a New Legendary Chapter",
         description: "Celebrate Genoa's new chapter with our Serie A Legends slot game.",
-        image: "https://placehold.co/150x100.png",
+        image: "https://res.cloudinary.com/ddoewyjwc/image/upload/v1755680841/raw_nqf8k1.png",
         date: "28 Jun",
         hint: "genoa soccer team",
     },
