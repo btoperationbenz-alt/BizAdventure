@@ -186,7 +186,7 @@ export default function Home() {
         <div className="w-full max-w-4xl mt-12">
             <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
-                    <Image src="https://wintru7.bet/media/255f757f32786c99d58a7.png" alt="Live Stream" fill className="rounded-lg object-cover" data-ai-hint="female streamer game" />
+                    <Image src="https://wintru7.bet/media/255f757f32786c99d58a7.png" alt="Live Stream" fill className="rounded-lg object-contain" data-ai-hint="female streamer game" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 md:p-8 flex flex-col justify-end text-white">
                         <h2 className="text-2xl md:text-4xl font-bold mb-2">Free Credit K88 Bonus</h2>
                         <h3 className="text-xl md:text-3xl font-bold mb-4">Spin & Win</h3>
