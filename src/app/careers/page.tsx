@@ -98,7 +98,7 @@ export default function CareersPage() {
                 </CardContent>
             </Card>
             <div className="text-center mt-12">
-                <Image src="https://placehold.co/800x400.png" alt="Wintru Team" width={800} height={400} className="rounded-lg border" data-ai-hint="corporate team meeting" />
+                <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755680397/raw_avcxui.png" alt="Wintru Team" width={800} height={400} className="rounded-lg border" data-ai-hint="corporate team meeting" />
             </div>
 
             <div className="space-y-8 mt-12">
