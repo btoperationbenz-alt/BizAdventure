@@ -31,28 +31,28 @@ export default function Home() {
       date: { day: '18', month: 'Aug' },
       title: 'Wintru Launches New High-Roller Slot Tournament',
       description: 'Compete for massive prizes in our exclusive new slot tournament. Are you ready to spin and win?',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755677388/raw_t4zrpy.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755677388/raw_t4zrpy.png',
       hint: 'casino tournament prize'
     },
     {
       date: { day: '17', month: 'Aug' },
       title: 'Inside Wintru LIVE: A Behind-the-Scenes Look',
       description: 'Meet our professional dealers and discover the magic behind our immersive live casino experience.',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755677621/raw_bmsvj2.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755677621/raw_bmsvj2.png',
       hint: 'casino dealer smiling'
     },
     {
       date: { day: '16', month: 'Aug' },
       title: 'Get Ready for the Wintru Sports Super Weekend',
       description: 'Boosted odds and special promotions on all major league games this weekend. Don\'t miss out!',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678572/raw_p3yrsv.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755678572/raw_p3yrsv.png',
       hint: 'stadium lights night'
     },
     {
       date: { day: '15', month: 'Aug' },
       title: 'Player Wins Record Jackpot on a Wintru Slot!',
       description: 'A lucky player from Port Moresby hit a life-changing jackpot. Could you be next?',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678665/raw_cslcbj.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755678665/raw_cslcbj.png',
       hint: 'jackpot winner celebration'
     },
     {
@@ -160,10 +160,12 @@ export default function Home() {
               MEGAH5 Download Now
             </Button>
           </Link>
-          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Download className="mr-2" />
-            VPOWER Download Now
-          </Button>
+          <Link href="https://vpower34.com/" target="_blank" className="w-full">
+            <Button variant="outline" className="h-16 w-full text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+              <Download className="mr-2" />
+              VPOWER Download Now
+            </Button>
+          </Link>
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
             <Download className="mr-2" />
             888KING Download Now
