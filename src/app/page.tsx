@@ -37,7 +37,7 @@ export default function Home() {
       date: { day: '17', month: 'Aug' },
       title: 'Inside Wintru LIVE: A Behind-the-Scenes Look',
       description: 'Meet our professional dealers and discover the magic behind our immersive live casino experience.',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755677621/raw_bmsvj2.png',
       hint: 'casino dealer smiling'
     },
     {
@@ -466,5 +466,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
