@@ -73,14 +73,14 @@ export default function Home() {
       date: { day: '12', month: 'Aug' },
       title: 'Wintru VIP Program: Exclusive Rewards Await',
       description: 'Learn about the perks and benefits of becoming a Wintru VIP member today.',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678943/raw_rdtrk0.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755678943/raw_rdtrk0.png',
       hint: 'luxury lifestyle rewards'
     },
     {
       date: { day: '11', month: 'Aug' },
       title: 'Responsible Gaming: Our Commitment at Wintru',
       description: 'Read about our dedication to providing a safe and responsible gaming environment for all our players.',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755679018/raw_ivwo4g.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_400,h_300/v1755679018/raw_ivwo4g.png',
       hint: 'support help concept'
     },
   ];
@@ -154,10 +154,12 @@ export default function Home() {
             <Download className="mr-2" />
             918KAYA Download Now
           </Button>
-          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Download className="mr-2" />
-            MEGAH5 Download Now
-          </Button>
+          <Link href="https://mgh5.megah5.com" target="_blank" className="w-full">
+            <Button variant="outline" className="h-16 w-full text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+              <Download className="mr-2" />
+              MEGAH5 Download Now
+            </Button>
+          </Link>
           <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
             <Download className="mr-2" />
             VPOWER Download Now
