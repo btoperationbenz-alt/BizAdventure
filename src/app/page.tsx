@@ -79,7 +79,7 @@ export default function Home() {
       date: { day: '11', month: 'Aug' },
       title: 'Responsible Gaming: Our Commitment at Wintru',
       description: 'Read about our dedication to providing a safe and responsible gaming environment for all our players.',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755679018/raw_ivwo4g.png',
       hint: 'support help concept'
     },
   ];
