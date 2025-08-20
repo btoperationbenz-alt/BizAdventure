@@ -150,10 +150,12 @@ export default function Home() {
         </div>
 
         <div className="w-full max-w-6xl grid grid-cols-1 md:grid-cols-4 gap-4">
-          <Button variant="outline" className="h-16 text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
-            <Download className="mr-2" />
-            918KAYA Download Now
-          </Button>
+          <Link href="https://123.889ifun.com/" target="_blank" className="w-full">
+            <Button variant="outline" className="h-16 w-full text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
+              <Download className="mr-2" />
+              918KAYA Download Now
+            </Button>
+          </Link>
           <Link href="https://mgh5.megah5.com" target="_blank" className="w-full">
             <Button variant="outline" className="h-16 w-full text-lg bg-white/80 backdrop-blur-sm border-primary/50 hover:bg-white">
               <Download className="mr-2" />
