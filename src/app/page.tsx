@@ -122,7 +122,7 @@ export default function Home() {
             <CarouselItem>
               <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative">
-                  <Image src="https://placehold.co/1200x675.png" alt="Hero Image" fill style={{objectFit: "cover"}} className="rounded-lg" data-ai-hint="business presentation" />
+                  <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755681300/raw_zfy6qo.png" alt="Hero Image" fill style={{objectFit: "cover"}} className="rounded-lg" data-ai-hint="business presentation" />
                   <div className="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-4">
                     <h1 className="text-4xl md:text-6xl font-bold">Welcome Papua New Guinea</h1>
                   </div>
