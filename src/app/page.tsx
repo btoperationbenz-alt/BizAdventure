@@ -30,7 +30,7 @@ export default function Home() {
       date: { day: '18', month: 'Aug' },
       title: 'Wintru Launches New High-Roller Slot Tournament',
       description: 'Compete for massive prizes in our exclusive new slot tournament. Are you ready to spin and win?',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755677388/raw_t4zrpy.png',
       hint: 'casino tournament prize'
     },
     {
@@ -321,8 +321,8 @@ export default function Home() {
                     <Image
                       src={currentProject.image}
                       alt={currentProject.title}
-                      width={activeTab === 'LIVE' ? 600 : 600}
-                      height={activeTab === 'LIVE' ? 400 : 400}
+                      width={600}
+                      height={400}
                       className="rounded-lg object-contain"
                       data-ai-hint={currentProject.hint}
                     />
@@ -466,3 +466,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
