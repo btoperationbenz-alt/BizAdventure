@@ -94,7 +94,7 @@ export default function Home() {
     LIVE: {
       title: 'WINTRU Live',
       description: "Experience the thrill of a real casino from the comfort of your home. Our live dealer games feature professional croupiers, real-time streaming, and interactive chat. Play classic table games like Blackjack, Roulette, and Baccarat, and feel the authentic casino atmosphere.",
-      image: 'https://placehold.co/600x400.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676082/raw_oqhgvx.png',
       hint: 'live casino dealer'
     },
     SPORT: {
@@ -459,5 +459,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
