@@ -51,7 +51,7 @@ export default function Home() {
       date: { day: '15', month: 'Aug' },
       title: 'Player Wins Record Jackpot on a Wintru Slot!',
       description: 'A lucky player from Port Moresby hit a life-changing jackpot. Could you be next?',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678665/raw_cslcbj.png',
       hint: 'jackpot winner celebration'
     },
     {
