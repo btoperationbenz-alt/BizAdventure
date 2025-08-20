@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Button } from "@/components/ui/button";
@@ -58,14 +59,14 @@ export default function Home() {
       date: { day: '14', month: 'Aug' },
       title: 'Wintru App Update: New Features & Smoother Gameplay',
       description: 'We\'ve rolled out a new update for our mobile app with exciting features and performance improvements.',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678759/raw_yckf6v.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,h_300,w_400/v1755678759/raw_yckf6v.png',
       hint: 'mobile phone apps'
     },
     {
       date: { day: '13', month: 'Aug' },
       title: 'Explore the Newest Additions to Wintru Other Games',
       description: 'From Keno to unique arcade challenges, discover the latest fun games added to our collection.',
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678860/raw_zvbq11.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,h_300,w_400/v1755678860/raw_zvbq11.png',
       hint: 'arcade games neon'
     },
     {
@@ -88,25 +89,25 @@ export default function Home() {
     SLOT: {
       title: 'WINTRU Game',
       description: "Explore a universe of thrilling slot games with endless themes and exciting features. From classic fruit machines to modern video slots with immersive graphics and bonus rounds, there's a game for every taste. Spin the reels for a chance to win massive jackpots and enjoy a dynamic gaming experience.",
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676622/raw_gxyxct.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_600,h_400/v1755676622/raw_gxyxct.png',
       hint: 'slot machine casino'
     },
     LIVE: {
       title: 'WINTRU Live',
       description: "Experience the thrill of a real casino from the comfort of your home. Our live dealer games feature professional croupiers, real-time streaming, and interactive chat. Play classic table games like Blackjack, Roulette, and Baccarat, and feel the authentic casino atmosphere.",
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676082/raw_oqhgvx.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_600,h_400/v1755676082/raw_oqhgvx.png',
       hint: 'live casino dealer'
     },
     SPORT: {
       title: 'WINTRU Sport',
       description: "Bet on your favorite sports with the best odds. We cover a wide range of sports including football, basketball, tennis, and more. With live betting, you can place your bets as the action unfolds. Get in the game and win big with Wintru Sport.",
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676195/raw_y9xec1.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_600,h_400/v1755676195/raw_y9xec1.png',
       hint: 'stadium soccer'
     },
     OTHER: {
       title: 'WINTRU Other Games',
       description: "Discover a variety of other exciting games. From lottery and keno to fishing games and other unique arcade-style options, there's always something new to try. Explore our collection and find your new favorite game.",
-      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676912/raw_nuqrv7.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/c_scale,w_600,h_400/v1755676912/raw_nuqrv7.png',
       hint: 'fishing game'
     }
   };
@@ -191,9 +192,11 @@ export default function Home() {
                         <h2 className="text-2xl md:text-4xl font-bold mb-2">Free Credit K88 Bonus</h2>
                         <h3 className="text-xl md:text-3xl font-bold mb-4">Spin & Win</h3>
                         <p className="text-sm md:text-base mb-4">Jackpot Slots</p>
-                        <Button variant="destructive" size="lg" className="max-w-xs">
-                            Register Now
-                        </Button>
+                        <Link href="https://heylink.me/truspin" target="_blank">
+                            <Button variant="destructive" size="lg" className="max-w-xs">
+                                Register Now
+                            </Button>
+                        </Link>
                     </div>
                 </CardContent>
             </Card>
@@ -227,9 +230,11 @@ export default function Home() {
                     <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-center text-primary-foreground">
                         <div className="text-center text-white">
                             <h2 className="text-5xl md:text-7xl font-bold mb-4" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
-                            <Button variant="destructive" size="sm">
-                                Register Now
-                            </Button>
+                             <Link href="https://heylink.me/truspin" target="_blank">
+                                <Button variant="destructive" size="sm">
+                                    Register Now
+                                </Button>
+                            </Link>
                         </div>
                     </div>
                 </CardContent>
@@ -264,9 +269,11 @@ export default function Home() {
                         <p className="text-muted-foreground mb-6">
                             Join the Wintru anniversary celebration with luxurious gifts and exciting events. Experience top-tier sports betting with Wintru Sports, IM Sports, and FB Sports. Your premier destination for online entertainment.
                         </p>
-                         <Button variant="destructive" size="lg">
-                            Register Now
-                        </Button>
+                         <Link href="https://heylink.me/truspin" target="_blank">
+                            <Button variant="destructive" size="lg">
+                                Register Now
+                            </Button>
+                        </Link>
                    </div>
                    <div className="md:w-1/2">
                         <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755675714/raw_fvdwzh.png" alt="Wintru App" width={600} height={400} className="rounded-lg" data-ai-hint="mobile app casino" />

@@ -22,7 +22,9 @@ export function Header() {
           </Button>
         </div>
         <div className="flex items-center justify-end space-x-2">
-          <Button>Join Now</Button>
+          <Link href="https://heylink.me/truspin" target="_blank">
+            <Button>Join Now</Button>
+          </Link>
         </div>
       </div>
     </header>
