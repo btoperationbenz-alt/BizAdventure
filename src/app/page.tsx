@@ -88,7 +88,7 @@ export default function Home() {
     SLOT: {
       title: 'WINTRU Game',
       description: "Explore a universe of thrilling slot games with endless themes and exciting features. From classic fruit machines to modern video slots with immersive graphics and bonus rounds, there's a game for every taste. Spin the reels for a chance to win massive jackpots and enjoy a dynamic gaming experience.",
-      image: 'https://placehold.co/600x400.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676195/raw_y9xec1.png',
       hint: 'slot machine casino'
     },
     LIVE: {
