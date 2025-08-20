@@ -323,7 +323,7 @@ export default function Home() {
                       alt={currentProject.title}
                       width={600}
                       height={400}
-                      className="rounded-lg object-contain"
+                      className="rounded-lg object-cover"
                       data-ai-hint={currentProject.hint}
                     />
                 </div>
@@ -435,8 +435,8 @@ export default function Home() {
                 {newsArticles.map((article, index) => (
                     <Card key={index} className="overflow-hidden group">
                         <CardContent className="p-0">
-                            <div className="relative">
-                                <Image src={article.image} alt={article.title} width={400} height={300} className="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105" data-ai-hint={article.hint} />
+                            <div className="relative aspect-[4/3]">
+                                <Image src={article.image} alt={article.title} fill className="object-cover transition-transform duration-300 group-hover:scale-105" data-ai-hint={article.hint} />
                                 <div className="absolute top-2 left-2 bg-black/50 text-white p-2 rounded-md text-center leading-none">
                                     <p className="font-bold text-lg">{article.date.day}</p>
                                     <p className="text-xs">{article.date.month}</p>
