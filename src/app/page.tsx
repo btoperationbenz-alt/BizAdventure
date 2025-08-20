@@ -106,8 +106,8 @@ export default function Home() {
     OTHER: {
       title: 'WINTRU Other Games',
       description: "Discover a variety of other exciting games. From lottery and keno to fishing games and other unique arcade-style options, there's always something new to try. Explore our collection and find your new favorite game.",
-      image: 'https://placehold.co/600x400.png',
-      hint: 'arcade games neon'
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755676912/raw_nuqrv7.png',
+      hint: 'fishing game'
     }
   };
 
