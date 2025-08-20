@@ -269,7 +269,7 @@ export default function Home() {
                         </Button>
                    </div>
                    <div className="md:w-1/2">
-                        <Image src="https://placehold.co/600x400.png" alt="Wintru App" width={600} height={400} className="rounded-lg" data-ai-hint="mobile app casino" />
+                        <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755675714/raw_fvdwzh.png" alt="Wintru App" width={600} height={400} className="rounded-lg" data-ai-hint="mobile app casino" />
                    </div>
                 </CardContent>
             </Card>
@@ -459,3 +459,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
