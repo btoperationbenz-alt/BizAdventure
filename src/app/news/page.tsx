@@ -10,7 +10,7 @@ const mainNews = [
     {
         title: "Wintru Slots Focus - From the National League to the Championship: Wrexham's 'Las Vegas Tradition' Inspires a Triple Jump Miracle",
         description: "Spin the reels on our new Wrexham-themed slot and hit your own jackpot miracle.",
-        image: "https://placehold.co/150x100.png",
+        image: "https://res.cloudinary.com/ddoewyjwc/image/upload/v1755680630/raw_n33ono.png",
         date: "29 Jun",
         hint: "wrexham owners celebrating",
     },
