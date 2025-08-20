@@ -65,7 +65,7 @@ export default function Home() {
       date: { day: '13', month: 'Aug' },
       title: 'Explore the Newest Additions to Wintru Other Games',
       description: 'From Keno to unique arcade challenges, discover the latest fun games added to our collection.',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678860/raw_zvbq11.png',
       hint: 'arcade games neon'
     },
     {
