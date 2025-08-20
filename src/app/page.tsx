@@ -58,7 +58,7 @@ export default function Home() {
       date: { day: '14', month: 'Aug' },
       title: 'Wintru App Update: New Features & Smoother Gameplay',
       description: 'We\'ve rolled out a new update for our mobile app with exciting features and performance improvements.',
-      image: 'https://placehold.co/400x300.png',
+      image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755678759/raw_yckf6v.png',
       hint: 'mobile phone apps'
     },
     {
