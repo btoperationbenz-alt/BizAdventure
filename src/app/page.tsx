@@ -223,7 +223,7 @@ export default function Home() {
         <div className="w-full max-w-4xl mt-12">
             <Card>
                 <CardContent className="flex aspect-video items-center justify-center p-0 relative rounded-lg">
-                    <Image src="https://placehold.co/1200x675.png" alt="Promotional banner" fill className="rounded-lg object-cover" data-ai-hint="female model finance app" />
+                    <Image src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755675538/raw_xrxfiu.png" alt="Promotional banner" fill className="rounded-lg object-cover" data-ai-hint="female model finance app" />
                     <div className="absolute inset-0 bg-black/10 p-8 flex flex-col justify-center items-center text-primary-foreground">
                         <div className="text-center text-white">
                             <h2 className="text-5xl md:text-7xl font-bold mb-4" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.5)' }}>Welcome Bonus 200%</h2>
