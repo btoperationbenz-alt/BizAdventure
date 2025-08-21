@@ -3,8 +3,9 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Wintru',
-  description: 'A corporate adventure game.',
+  title: 'Papua New Guinea Online Casino Games – Play Free & Win Big',
+  description: "Papua New Guinea's premier online casino! Elevate your gaming experience with PNGs for Free Download, Asia's most trusted platform. Play safely and with confidence!",
+  keywords: "online casino png,online gambling png,png online betting,png online betting sites,online casino site",
 };
 
 export default function RootLayout({
